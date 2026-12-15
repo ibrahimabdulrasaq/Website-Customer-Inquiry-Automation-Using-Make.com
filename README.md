@@ -83,7 +83,7 @@ A Sleep module was added before the routing stage.
 
 This introduces a delay before the workflow proceeds to the customer response routes.
 
-<img width="650" height="539" alt="15 12 2026_11 12 00_REC" src="https://github.com/user-attachments/assets/f7f9308e-f83d-4a72-9f74-fde97fd97adb" />
+<img width="446" height="319" alt="delay" src="https://github.com/user-attachments/assets/01d03243-0a42-4f27-8ef6-b7be6f233b94" />
 
 ### Step 7: Configure Budget-Based Routing
 
