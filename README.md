@@ -2,8 +2,6 @@
 
 ## Project Overview
 
-<img width="1051" height="180" alt="15 12 2026_10 41 42_REC" src="https://github.com/user-attachments/assets/617ff511-784f-4538-a1f0-df68e1012242" />
-
 <img width="1338" height="594" alt="15 12 2026_10 46 27_REC" src="https://github.com/user-attachments/assets/40e4a2a2-7c1e-4a88-bddb-715f7c19278d" />
 
 The Website Customer Inquiry Automation is a workflow built with Make.com to automate the handling of customer inquiries submitted through a website form.
@@ -57,6 +55,8 @@ The webhook serves as the trigger for the automation workflow.
 
 Since Zite was not natively available in Make.com, the webhook integration provided a way to connect both platforms.
 
+<img width="653" height="537" alt="15 12 2026_11 11 03_REC" src="https://github.com/user-attachments/assets/73429a4a-ffe4-44ec-9537-248d21f81983" />
+
 ### Step 3: Connect Zite to Make.com
 
 The webhook connection was configured to allow information submitted through the Zite form to reach Make.com.
@@ -73,11 +73,15 @@ Google Sheets was connected to the workflow using the Add a Row module.
 
 This allows customer inquiry information received through the form to be added to the spreadsheet.
 
+<img width="1366" height="497" alt="15 12 2026_10 57 35_REC" src="https://github.com/user-attachments/assets/9f71d6fc-d049-41cd-b278-bb5d4d916ac5" />
+
 ### Step 6: Introduce a Delay
 
 A Sleep module was added before the routing stage.
 
 This introduces a delay before the workflow proceeds to the customer response routes.
+
+<img width="650" height="539" alt="15 12 2026_11 12 00_REC" src="https://github.com/user-attachments/assets/f7f9308e-f83d-4a72-9f74-fde97fd97adb" />
 
 ### Step 7: Configure Budget-Based Routing
 
@@ -107,6 +111,8 @@ The customer information received through the form is used to personalise the em
 The workflow was tested to verify that the integrations and routing operated as expected.
 
 After testing, the automation was successfully published.
+
+<img width="1051" height="180" alt="15 12 2026_10 41 42_REC" src="https://github.com/user-attachments/assets/617ff511-784f-4538-a1f0-df68e1012242" />
 
 ## Workflow Structure
 
