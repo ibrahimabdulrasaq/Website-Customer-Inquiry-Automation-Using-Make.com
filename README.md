@@ -47,6 +47,8 @@ The customer inquiry form was created using Zite.
 
 The form collects customer information and allows customers to provide details about their inquiries, including their budget.
 
+<img width="1114" height="578" alt="zite form" src="https://github.com/user-attachments/assets/0d452811-816d-4ca8-afaf-db409f298510" />
+
 ### Step 2: Create a Webhook in Make.com
 
 A custom webhook was created in Make.com to receive submissions from the Zite form.
