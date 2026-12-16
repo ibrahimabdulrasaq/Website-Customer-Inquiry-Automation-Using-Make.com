@@ -4,7 +4,7 @@
 
 <img width="1338" height="594" alt="15 12 2026_10 46 27_REC" src="https://github.com/user-attachments/assets/40e4a2a2-7c1e-4a88-bddb-715f7c19278d" />
 
-The Website Customer Inquiry Automation is a workflow built with Make.com to automate the handling of customer inquiries submitted through a website form.
+This Website Customer Inquiry Automation is a workflow built with Make.com to automate the handling of customer inquiries submitted through a website form.
 
 The form was created using **Zite**, while **Make.com** handles the automation process.
 
